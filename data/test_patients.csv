@@ -1,0 +1,6 @@
+age,blood_urea,serum_creatinine,hemoglobin,specific_gravity,albumin,pus_cell,red_blood_cells,hypertension,diabetes mellitus,coronary_artery_disease,appetite,prediction
+48,50,1.2,15.0,1.020,1,normal,normal,yes,no,no,good,ckd
+62,20,0.7,14.5,1.015,0,normal,normal,no,yes,yes,poor,notckd
+45,30,0.9,13.0,1.010,0,normal,normal,no,no,no,good,notckd
+70,100,2.8,10.0,1.025,2,abnormal,abnormal,yes,no,no,poor,ckd
+55,35,1.1,14.0,1.020,1,normal,normal,yes,no,no,good,ckd
